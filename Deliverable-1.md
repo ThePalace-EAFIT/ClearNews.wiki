@@ -8,7 +8,7 @@ Unlike **manually fact-checking or relying on unreliable sources**, our **web ap
 
 * **PRODUCT VISION BOARD**
 
-![image](https://github.com/user-attachments/assets/57860a29-3ccb-4135-ace9-c4f617723128)
+![image](https://github.com/user-attachments/assets/9b962f61-e569-416a-8e01-0a69925d5b56)
 
 ***
 
