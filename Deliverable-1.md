@@ -33,3 +33,16 @@ ClearNews is designed for individuals who consume and share news online, includi
 - **Credibility Score:** A numerical representation of how trustworthy a news article is, based on AI analysis.
 - **Database:** A structured collection of news sources and historical fact-checking data used for analysis.
 
+# 2. References
+The cost of this project is mainly the time invested on it and the use of external APIs text analysis, Fact-Checking and classification of fake news
+
+While no formal survey has been conducted, misinformation is a well-documented issue, and users across social media platforms express concerns about verifying the credibility of news. ClearNews aims to bridge this gap by providing a user-friendly, AI-powered fact-checking tool.
+
+For development, we will be using the following technologies and libraries, which may evolve based on project need. At the moment this list is a placeholder and is going to change as the project advances on the development:
+
+- **Django** (Backend framework) - [[Django Documentation](https://docs.djangoproject.com/en/5.0/)](https://docs.djangoproject.com/en/5.0/)
+- **Natural Language Processing (NLP) models** for text analysis
+- **External APIs for fact-checking and news verification**
+
+These tools will be used to build a robust, scalable, and efficient web application that empowers users to verify news credibility with ease.
+
