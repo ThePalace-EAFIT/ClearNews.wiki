@@ -40,10 +40,10 @@ While no formal survey has been conducted, misinformation is a well-documented i
 
 For development, we will be using the following technologies and libraries. At the moment this list is a placeholder and is going to change as the project advances on the development:
 
-- **Django** (Backend framework) - [[Django Documentation](https://docs.djangoproject.com/en/5.0/)](https://docs.djangoproject.com/en/5.0/)
+- **Django** (Backend framework) - [[Django Documentation](https://docs.djangoproject.com/en/5.0/)]
 - **Natural Language Processing (NLP) models** for text analysis
 - **External APIs for fact-checking and news verification**
-- **HTML** - [[HTML Documentation] (https://developer.mozilla.org/en-US/docs/Web/HTML)]
+- **HTML** - [[HTML Documentation](https://developer.mozilla.org/en-US/docs/Web/HTML)]
 
 These tools will be used to build a robust, scalable, and efficient web application that empowers users to verify news credibility with ease.
 
