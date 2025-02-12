@@ -47,3 +47,27 @@ For development, we will be using the following technologies and libraries. At t
 
 These tools will be used to build a robust, scalable, and efficient web application that empowers users to verify news credibility with ease.
 
+# 3. Functional Requirements
+
+- **FN-01** - The web app shall allow users to input a news article URL for verification.
+- **FN-02** - The web app shall allow users to manually enter text for news verification.
+- **FN-03** - The web app shall analyze the credibility of a news article using AI.
+- **FN-04** - The web app shall provide a credibility score for the analyzed news.
+- **FN-05** - The web app shall display an explanation of the credibility score.
+- **FN-06** - The web app shall store previous user searches for future reference.
+- **FN-07** - The web app shall allow users to view a history of analyzed news articles.
+- **FN-08** - The web app shall provide an option to compare multiple news sources.
+- **FN-09** - The web app shall categorize news sources as trustworthy, neutral, or unreliable.
+- **FN-10** - The web app shall integrate external fact-checking databases.
+- **FN-11** - The web app shall support user authentication including sign-up and login.
+- **FN-12** - The web app shall allow users to report incorrect credibility assessments.
+- **FN-13** - The web app shall authenticate user credentials within 2 seconds under ideal conditions.
+- **FN-14** - The web app shall allow users to filter news analysis results by topic.
+- **FN-15** - The web app shall provide users with an option to save favorite news sources.
+- **FN-16** - The web app shall support multi-language news verification.
+- **FN-17** - The web app could provide real-time news verification for trending topics.
+- **FN-18** - The web app could integrate AI-generated summaries of analyzed news articles.
+- **FN-19** - The web app could provide a browser extension for quick news verification.
+- **FN-20** - If the user subscribes to a premium plan, the web app could offer in-depth AI-driven analysis reports.
+
+
