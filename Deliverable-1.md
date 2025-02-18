@@ -49,25 +49,22 @@ These tools will be used to build a robust, scalable, and efficient web applicat
 
 # 3. Functional Requirements
 
-- **FN-01** - The web app shall allow users to input a news article URL for verification.
-- **FN-02** - The web app shall allow users to manually enter text for news verification.
-- **FN-03** - The web app shall analyze the credibility of a news article using AI.
-- **FN-04** - The web app shall provide a credibility score for the analyzed news.
-- **FN-05** - The web app shall display an explanation of the credibility score.
-- **FN-06** - The web app shall store previous user searches for future reference.
-- **FN-07** - The web app shall allow users to view a history of analyzed news articles.
-- **FN-08** - The web app shall provide an option to compare multiple news sources.
-- **FN-09** - The web app shall categorize news sources as trustworthy, neutral, or unreliable.
-- **FN-10** - The web app shall integrate external fact-checking databases.
-- **FN-11** - The web app shall support user authentication including sign-up and login.
-- **FN-12** - The web app shall allow users to report incorrect credibility assessments.
-- **FN-13** - The web app shall authenticate user credentials within 2 seconds under ideal conditions.
-- **FN-14** - The web app shall allow users to filter news analysis results by topic.
-- **FN-15** - The web app shall provide users with an option to save favorite news sources.
-- **FN-16** - The web app shall support multi-language news verification.
-- **FN-17** - The web app could provide real-time news verification for trending topics.
-- **FN-18** - The web app could integrate AI-generated summaries of analyzed news articles.
-- **FN-19** - The web app could provide a browser extension for quick news verification.
-- **FN-20** - If the user subscribes to a premium plan, the web app could offer in-depth AI-driven analysis reports.
-
-
+* **US-01.** If the user enters a text or a URL of a news article, the ClearNews system shall analyze the content of the news using natural language processing to detect patterns of misinformation, completing the analysis in less than 5 seconds.
+* **US-02.** The system shall update its source credibility database at least once a month to ensure up-to-date fact-checking.
+* **US-03.** The system shall be fully functional across all modern browsers, including Chrome, Firefox, Edge, and Safari.
+* **US-04.** When the system analyzes an article, the ClearNews system shall check the news source against a database of reliable and unreliable sources, updated at least once a month, to improve credibility evaluation.
+* **US-05.** The system shall comply with standard security protocols to ensure the safety of user data.
+* **US-06.** For each analyzed article, the system shall provide a detailed explanation of the credibility score, including key factors that influenced the assessment.
+* **US-07.** The ClearNews web application shall be responsive and optimized for mobile devices.
+* **US-08.** The system shall integrate with external fact-checking APIs to enhance the credibility assessment process.
+* **US-09.** The system shall provide real-time feedback to users as the analysis is being processed.
+* **US-10.** If a user submits a news article for verification, the ClearNews system shall process the analysis in less than 5 seconds to ensure a smooth user experience.
+* **US-11.** At any time of the day, the ClearNews system shall be available at least 99% of the time to guarantee continuous access.
+* **US-12.** Users shall be able to create an account and log in to access additional features such as saved articles and personalized recommendations.
+* **US-13.** The system shall support news verification in at least three major languages, including English and Spanish.
+* **US-14.** Users shall have the ability to report false positives or inaccuracies in the credibility assessment results.
+* **US-15.** The system shall be designed to handle at least 10,000 concurrent users without performance degradation.
+* **US-16.** The system shall provide a user dashboard that allows users to track previously analyzed news articles and their results.
+* **US-17.** All user data and analyzed articles shall be stored and transmitted securely using encryption protocols.
+* **US-18.** If the user submits an article for verification, the ClearNews system shall assess the credibility of the article using machine learning and NLP models to generate a reliability score in less than 5 seconds.
+* **US-19.** The system shall implement logging and monitoring mechanisms to track performance, errors, and user activity for security and maintenance purposes.
