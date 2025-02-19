@@ -70,9 +70,9 @@ These tools will be used to build a robust, scalable, and efficient web applicat
 * **FR-19.** The user shall be able to access the history search.
 * **FR-20.** When an article is analyzed, the system shall save it in the database.
 
-## 3.1 Requirements prioritisation.
+## 3.1 Requirements prioritization.
 
-The method that we use for the requirements prioritisation is the technique MoSCoW.
+The method that we use for the requirements prioritization is the technique MoSCoW.
 
 **Must Have**
 
@@ -81,6 +81,7 @@ The method that we use for the requirements prioritisation is the technique MoSC
 * **FR-06.** For each analyzed article, the system shall provide a detailed explanation of the credibility score.
 * **FR-08.** The system shall integrate with external fact-checking APIs to enhance the credibility assessment process.
 * **FR-12.** Users shall be able to create an account and log in to access additional features such as saved articles and personalized recommendations.
+* **FR-15.** The user shall have the ability to search in the database for verified news uploaded by other users.
 * **FR-18.** If the user submits an article for verification, the system shall assess the credibility of the article using machine learning.
 * **FR-17.** All user data and analyzed articles shall be stored and transmitted securely using encryption protocols. 
 * **FR-20.** When an article is analyzed, the system shall save it in the database.
@@ -91,7 +92,6 @@ The method that we use for the requirements prioritisation is the technique MoSC
 * **FR-16.** The system shall provide a user dashboard that allows users to track previously analyzed news articles and their results.
 * **FR-09.** The system shall provide real-time feedback to users as the analysis is being processed.
 * **FR-13.** The system shall support news verification in at least three major languages, including English and Spanish.
-* **FR-15.** The user shall have the ability to search in the database for verified news uploaded by other users.
 * **FR-03.** The system shall be fully functional across all modern browsers.
 * **FR-07.** The system shall be responsive and optimized for mobile devices.
 
