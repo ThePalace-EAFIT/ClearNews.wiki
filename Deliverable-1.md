@@ -88,17 +88,17 @@ The method that we use for the requirements prioritization is the technique MoSC
 
 **Should Have**
 
-* **FR-10.** If a user submits a news article for verification, the system shall process the analysis in less than 5 seconds to ensure a smooth user experience.
-* **FR-16.** The system shall provide a user dashboard that allows users to track previously analyzed news articles and their results.
-* **FR-09.** The system shall provide real-time feedback to users as the analysis is being processed.
-* **FR-13.** The system shall support news verification in at least three major languages, including English and Spanish.
 * **FR-03.** The system shall be fully functional across all modern browsers.
 * **FR-07.** The system shall be responsive and optimized for mobile devices.
+* **FR-09.** The system shall provide real-time feedback to users as the analysis is being processed.
+* **FR-10.** If a user submits a news article for verification, the system shall process the analysis in less than 5 seconds to ensure a smooth user experience.
+* **FR-13.** The system shall support news verification in at least three major languages, including English and Spanish.
+* **FR-16.** The system shall provide a user dashboard that allows users to track previously analyzed news articles and their results.
 
 **Could Have**
 
-* **FR-14.** Users shall have the ability to report false positives or inaccuracies in the credibility assessment results.
 * **FR-02.** The system shall update its source credibility database at least once a month.
-* **FR-19.** The user shall be able to access the history search.
 * **FR-05.** The system shall comply with standard security protocols to ensure the safety of user data.
 * **FR-11.** At any time of the day, the system shall be available at least 99% of the time to guarantee continuous access.
+* **FR-14.** Users shall have the ability to report false positives or inaccuracies in the credibility assessment results.
+* **FR-19.** The user shall be able to access the history search.
