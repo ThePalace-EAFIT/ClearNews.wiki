@@ -30,5 +30,3 @@ We met for make the last requirements for the second delivery.
 **Santiago Vélez:** I created the components model.
 
 **Santiago Palacio:** I created the deployment model.
-
-# Week #9
