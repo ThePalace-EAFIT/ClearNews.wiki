@@ -9,7 +9,7 @@ We met for make the  feedback and review the teacher's advice and corrections.
 
 # VI. Weekly 6: 2025-02-27
 
-we met to make adjustments to the backlog and decide whether to store the news in the database or not.
+We met to make adjustments to the backlog and decide whether to store the news in the database or not.
 
 **Santiago Vélez:** I organized the priorities and requirements of each sprint.
 
