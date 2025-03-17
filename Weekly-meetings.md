@@ -1,19 +1,34 @@
-# Week #5
+# V. Weekly 5: 2025-02-19
 
 We met for make the  feedback and review the teacher's advice and corrections.
 
-Santiago: I made a few tweaks and finished the main page and the project preview.
+**Santiago Vélez:** I made a few tweaks and finished the main page and the project preview.
 
-# Week #6
-
-
-
-# Week #7
+**Santiago Palacio:** I created the weekly meetings section in GitHub.
 
 
+# VI. Weekly 6: 2025-02-27
 
-# Week #8 
+we met to make adjustments to the backlog and decide whether to store the news in the database or not.
 
+**Santiago Vélez:** I organized the priorities and requirements of each sprint.
 
+**Santiago Palacio:** I finished adjusting the backlog and requirements.
+
+# VII. Weekly 7: 2025-03-05
+
+We met to define how we were going to do the second sprint.
+
+**Santiago Vélez:** I created the app accounts and I started to create the form for login.
+
+**Santiago Palacio:** I created the model User and I finished the login.
+
+# VIII. Weekly 8: 2025-03-14
+
+We met for make the last requirements for the second delivery.
+
+**Santiago Vélez:** I created the components model.
+
+**Santiago Palacio:** I created the deployment model.
 
 # Week #9
