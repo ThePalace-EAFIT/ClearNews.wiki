@@ -53,7 +53,7 @@ These tools will be used to build a robust, scalable, and efficient web applicat
 * **FR-02.** The system shall update its source credibility database at least once a month.
 * **FR-03.** The system shall be fully functional across all modern browsers.
 * **FR-04.** When the system analyzes an article, the system shall check the news source against a database of reliable and unreliable sources.
-* **FR-05.** The system shall comply with standard security protocols to ensure the safety of user data.
+* **FR-05.** The system shall works at all times and have no errors that can affect the user experience.
 * **FR-06.** For each analyzed article, the system shall provide a detailed explanation of the credibility score.
 * **FR-07.** The system shall be responsive and optimized for mobile devices.
 * **FR-08.** The system shall integrate with external fact-checking APIs to enhance the credibility assessment process.
@@ -88,6 +88,7 @@ The method that we use for the requirements prioritization is the technique MoSC
 
 **Should Have**
 
+* **FR-05.** The system shall works at all times and have no errors that can affect the user experience.
 * **FR-03.** The system shall be fully functional across all modern browsers.
 * **FR-07.** The system shall be responsive and optimized for mobile devices.
 * **FR-09.** The system shall provide real-time feedback to users as the analysis is being processed.
@@ -98,7 +99,6 @@ The method that we use for the requirements prioritization is the technique MoSC
 **Could Have**
 
 * **FR-02.** The system shall update its source credibility database at least once a month.
-* **FR-05.** The system shall comply with standard security protocols to ensure the safety of user data.
 * **FR-11.** At any time of the day, the system shall be available at least 99% of the time to guarantee continuous access.
 * **FR-14.** Users shall have the ability to report false positives or inaccuracies in the credibility assessment results.
 * **FR-19.** The user shall be able to access the history search.
