@@ -19,14 +19,14 @@ We met to make adjustments to the backlog and decide whether to store the news i
 
 We met to define how we were going to do the second sprint.
 
-**Santiago Vélez:** I created the app accounts and I started to create the form for login.
+**Santiago Vélez:** I created the app accounts and I started to create the form for login, I am going to start working on the API implementation.
 
-**Santiago Palacio:** I created the model User and finished the login, I am going to start working on the API implementation.
+**Santiago Palacio:** I made front-end adjustments and started to investigate about the other options of our web.
 
 # VIII. Weekly 8: 2025-03-14
 
 We met for make the last requirements for the second delivery.
 
-**Santiago Vélez:** I created the components model.
+**Santiago Vélez:** I created the components model, the implementation of the API it's more complex than expected but i will continue working on it.
 
-**Santiago Palacio:** I created the deployment model, the implementation of the API it's more complex than expected but i will continue working on it.
+**Santiago Palacio:** I created the deployment model.
