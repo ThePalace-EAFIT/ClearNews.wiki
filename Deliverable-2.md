@@ -3,7 +3,7 @@
 
 Diagram made with Draw.io
 
-![Deploy](https://github.com/user-attachments/assets/a8efd6d9-2c85-4f12-882d-79752150decf)
+![Deploy](https://github.com/user-attachments/assets/59f66d7e-9b33-40d8-95f7-b0f38d38dfd5)
 
 ## _1.2. Component Diagram_
 
