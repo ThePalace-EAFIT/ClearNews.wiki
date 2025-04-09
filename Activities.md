@@ -85,3 +85,47 @@ To be a global reference in the fight against fake news, strengthening the digit
 # 9. Logo
 
 ![logo_ClearNews](https://github.com/user-attachments/assets/99a16329-80f3-4d0e-800d-b17f7fccdab3)
+
+# 10. Color palette
+
+![Captura desde 2025-04-09 10-07-56](https://github.com/user-attachments/assets/8575beae-e439-4e65-bc96-7d4f780e674c)
+
+### Primary color (dark blue logo)
+
+#0C3C4C - Conveys confidence, professionalism and technology.
+
+
+### Secondary color
+
+#56B2C7 - A light blue that complements the primary color well and adds a modern and fresh touch.
+
+
+### Accent Color
+
+#F4B400 - Mustard yellow, ideal for action buttons or highlighting warnings/verified information.
+
+
+### Light neutral color (backgrounds)
+
+#F8F9FA - Near white, excellent for eye fatigue.
+
+
+### Dark neutral color (text)
+
+#212529 - Dark gray for legible and elegant typography.
+
+# 11. Typography.
+
+## Headlines / logo:
+
+### Montserrat
+
+Modern, clean and with a lot of presence. Ideal for titles and brand names.
+
+
+
+## Body text and content:
+
+### Inter
+
+It is very legible and is designed for display, ideal for showing verification results or news.
