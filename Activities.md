@@ -68,3 +68,20 @@ ClearNews is a web application designed to solve this problem by using artificia
 
 ![apps](https://github.com/user-attachments/assets/1f1497c9-6822-4539-9e1e-dc990eb80fa0)
 
+# 7. Mission and vision
+
+### Mission
+
+To provide users and researchers with a reliable and accessible platform to verify the veracity of news, using artificial intelligence and advanced technological tools. We promote critical thinking and access to verified information to combat online misinformation.
+
+### Vision
+
+To be a global reference in the fight against fake news, strengthening the digital ecosystem with automated and collaborative tools that foster an informed, aware and empowered society.
+
+# 8. Slogan
+
+### "Because not everything you read is true"
+
+# 9. Logo
+
+![logo_ClearNews](https://github.com/user-attachments/assets/99a16329-80f3-4d0e-800d-b17f7fccdab3)
