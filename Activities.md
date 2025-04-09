@@ -126,6 +126,21 @@ Modern, clean and with a lot of presence. Ideal for titles and brand names.
 
 ## Body text and content:
 
-### Inter
+### InteR
 
 It is very legible and is designed for display, ideal for showing verification results or news.
+
+# 12. Usability principles.
+
+| Principle                                                  | Yes | Not | Is not relevant |
+|------------------------------------------------------------|-----|-----|-----------------|
+| 1. System Status Visibility                                |  X  |     |                 |
+| 2. Using the User's Language                               |     |  X  |                 |
+| 3. Control and Freedom for the User                        |     |     |        X        |
+| 4. Consistency and Standards                               |  X  |     |                 |
+| 5. Preventing Errors                                       |     |  X  |                 |
+| 6. Minimizing Memory Burden (Recognition over Recall)      |  X  |     |                 |
+| 7. Flexibility and Efficiency of Use                       |     |     |        X        |
+| 8. Aesthetic Dialogues and Minimalist Design               |  X  |     |                 |
+| 9. Help Recognizing, Diagnosing and Recovering from Errors |     |  X  |                 |
+| 10. Help and Documentation                                 |  X  |     |                 |
