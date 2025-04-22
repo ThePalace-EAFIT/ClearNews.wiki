@@ -30,3 +30,35 @@ We met for make the last requirements for the second delivery.
 **Santiago Vélez:** I created the components model, the implementation of the API it's more complex than expected but i will continue working on it.
 
 **Santiago Palacio:** I created the deployment model.
+
+# IX. Weekly 9: 2025-03-19
+
+We met to analyse the feedback and review the teacher's advice and corrections.
+
+**Santiago Vélez:** I changed the functional requirements in the backlog.
+
+**Santiago Palacio:** I changed the requirements.
+
+# X. Weekly 10: 2025-03-27
+
+We met for make the next requirements.
+
+**Santiago Vélez:** I corrected some errors.
+
+**Santiago Palacio:** I made the connection with chatgpt API.
+
+# XI. Weekly 11: 2025-04-02
+
+We met for continue with the development.
+
+**Santiago Vélez:** I created the user dashboard.
+
+**Santiago Palacio:** I created the user history search.
+
+# XII. Weekly 12: 2025-04-08
+
+We met for continue with the third delivery..
+
+**Santiago Vélez:** I improved the interface.
+
+**Santiago Palacio:** I improved the main page with the latest news.
