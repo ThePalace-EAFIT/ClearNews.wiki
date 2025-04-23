@@ -49,7 +49,7 @@ These tools will be used to build a robust, scalable, and efficient web applicat
 
 # 3. Functional Requirements
 
-* **FR-01.** If the user enters a text or a URL of a news article, the system shall analyze the content of the news using natural language processing to detect patterns of misinformation.
+* **FR-01.** When an article is analyzed, the system shall save it in the database.
 * **FR-02.** The system should show the latest news on the main page.
 * **FR-03.** The system should allow the user to see an average credibility of the news that he has verified.
 * **FR-04.** The user can verify a new with a link.
@@ -68,7 +68,6 @@ These tools will be used to build a robust, scalable, and efficient web applicat
 * **FR-17.** The system shall allow users to copy the results of an analysis with a single click.
 * **FR-18.** If the user submits an article for verification, the system shall assess the credibility of the article using machine learning.
 * **FR-19.** The user shall be able to access the history search.
-* **FR-20.** When an article is analyzed, the system shall save it in the database.
 
 ## 3.1 Requirements prioritization.
 
@@ -76,7 +75,6 @@ The method that we use for the requirements prioritization is the technique MoSC
 
 **Must Have**
 
-* **FR-01.** If the user enters a text or a URL of a news article, the system shall analyze the content of the news using natural language processing to detect patterns of misinformation
 * **FR-04.** The user can verify a new with a link.
 * **FR-06.** For each analyzed article, the system shall provide a detailed explanation of the credibility score.
 * **FR-08.** The system shall integrate with external fact-checking APIs to enhance the credibility assessment process.
@@ -84,7 +82,7 @@ The method that we use for the requirements prioritization is the technique MoSC
 * **FR-15.** The user shall have the ability to search in the database for verified news uploaded by other users.
 * **FR-18.** If the user submits an article for verification, the system shall assess the credibility of the article using machine learning.
 * **FR-17.** The system shall allow users to copy the results of an analysis with a single click.
-* **FR-20.** When an article is analyzed, the system shall save it in the database.
+* **FR-01.** When an article is analyzed, the system shall save it in the database.
 
 **Should Have**
 
