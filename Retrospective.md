@@ -9,3 +9,9 @@ After the delivery, we met to review the teacher's recommendations and redefine 
 For sprint 2 we created the connection with the google api to perform verified news search and we implemented the login implementation.
 
 After the delivery, we met to review the recommendations of the professor, based on this we decided to redefine the backlog because we had several requirements that were not functional and therefore, we added things that we had not thought and that give robustness to the project.
+
+# III. Retrospective 3.
+
+For sprint 3 we made the implementation of the chatgpt api to analyse news with a link or a plain text and we also created the dashboard.
+
+After the delivery, we met to review the recommendations of the professor, for this, we made the corrections for the diagrams because these are bad. We decided to continue with development as we were doing.
