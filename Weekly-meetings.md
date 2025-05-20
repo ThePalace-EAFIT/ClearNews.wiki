@@ -57,8 +57,48 @@ We met for continue with the development.
 
 # XII. Weekly 12: 2025-04-08
 
-We met for continue with the third delivery..
+We met to continue with the third delivery.
 
 **Santiago Vélez:** I improved the interface.
 
 **Santiago Palacio:** I improved the main page with the latest news.
+
+# XIII. Weekly 13: 2025-04-23
+
+We met to analyze feedback and review the teacher's advice and corrections for the third sprint.
+
+**Santiago Vélez:** I made the retrospective.
+
+**Santiago Palacio:** I made the corrections of the "weekly meetings".
+
+# XIV. Weekly 14: 2025-04-29
+
+We met to define how we were going to share the development.
+
+**Santiago Vélez:** I made the corrections of the implementation view diagram.
+
+**Santiago Palacio:** I continued with the development.
+
+# XV. Weekly 15: 2025-05-09
+
+We met to continue with the fourth delivery.
+
+**Santiago Vélez:** I made the corrections of the data model diagram.
+
+**Santiago Palacio:** I made the translation into English and Portuguese.
+
+# XVI. Weekly 16: 2025-05-14
+
+We met to continue with the fourth delivery.
+
+**Santiago Vélez:** I improved the frontend.
+
+**Santiago Palacio:** I finished the app development.
+
+# XVII. Weekly 17: 2025-05-20
+
+We met with other friends from the career to do the usability analysis.
+
+**Santiago Vélez:** I did the deployment in AWS.
+
+**Santiago Palacio:** I did the usability analysis.
