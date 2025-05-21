@@ -15,3 +15,9 @@ After the delivery, we met to review the recommendations of the professor, based
 For sprint 3 we made the implementation of the chatgpt api to analyse news with a link or a plain text and we also created the dashboard.
 
 After the delivery, we met to review the recommendations of the professor, for this, we made the corrections for the diagrams because these are bad. We decided to continue with development as we were doing.
+
+# IV. Retrospective 4.
+
+In Sprint 4, we successfully completed development and deployed the application, meeting the stated requirements. The implemented functionality is robust and operational, which was a positive result for the team. 
+
+However, we identified that the interface could be improved, especially in terms of usability. We received a suggestion from the professor regarding the location of the search bar, indicating that it would be more appropriate to place it on the home page. As an action for the next sprint, we plan to redesign the home interface and include the search bar in a visible and accessible location. We will subsequently validate with the professor or users whether the improvement meets expectations.
