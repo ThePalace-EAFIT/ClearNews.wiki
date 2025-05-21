@@ -5,3 +5,5 @@ Welcome to the ClearNews wiki!
 2. [Deliverable 2: Solution design and Functionality preview](https://github.com/ThePalace-EAFIT/ClearNews/wiki/Deliverable-2)
 
 3. [Deliverable 3: MVP](https://github.com/ThePalace-EAFIT/ClearNews/wiki/Deliverable-3)
+
+4. [Deliverable 4: MVP + Documentation](https://github.com/ThePalace-EAFIT/ClearNews/wiki/Deliverable-4)
