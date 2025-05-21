@@ -71,9 +71,9 @@ We met to analyze feedback and review the teacher's advice and corrections for t
 
 **Santiago Palacio:** I made the corrections of the "weekly meetings".
 
-# XIV Weekly 14 – 2025-04-29
+# XIV. Weekly 14: 2025-04-29
 
-**Santiago Vélez  
+**Santiago Vélez**  
 What did I do?  
 I made corrections to the implementation view diagram.  
 What difficulties did I have?  
@@ -81,7 +81,7 @@ Understanding some of the errors pointed out during the previous review.
 What will I do?  
 Help organize the work for the fourth delivery.
 
-**Santiago Palacio  
+**Santiago Palacio**
 What did I do?  
 I continued with the application development.  
 What difficulties did I have?  
@@ -90,9 +90,9 @@ What will I do?
 Keep working on the development to meet the delivery requirements.
 
 
-# XV Weekly 15 – 2025-05-09
+# XV. Weekly 15: 2025-05-09
 
-**Santiago Vélez  
+**Santiago Vélez**  
 What did I do?**  
 I corrected the data model diagram.  
 What difficulties did I have?**  
@@ -100,7 +100,7 @@ Aligning the changes with the current implementation.
 What will I do?**  
 Review the remaining diagrams to ensure consistency.
 
-**Santiago Palacio  
+**Santiago Palacio**  
 What did I do?  
 I translated the application into English and Portuguese.  
 What difficulties did I have?  
@@ -109,9 +109,9 @@ What will I do?
 Validate that internationalization works throughout the app.
 
 
-# XVI Weekly 16 – 2025-05-14
+# XVI. Weekly 16: 2025-05-14
 
-**Santiago Vélez  
+**Santiago Vélez**  
 What did I do?  
 I improved the frontend for better user experience.  
 What difficulties did I have?  
@@ -119,7 +119,7 @@ Aligning styles and components across screen sizes.
 What will I do?  
 Collaborate on final testing of the application.
 
-**Santiago Palacio  
+**Santiago Palacio**  
 What did I do?  
 I finished the complete development of the app.  
 What difficulties did I have?  
@@ -128,9 +128,9 @@ What will I do?
 Prepare the app for cloud deployment.
 
 
-# XVII Weekly 17 – 2025-05-20
+# XVII. Weekly 17: 2025-05-20
 
-**Santiago Vélez  
+**Santiago Vélez**  
 What did I do?  
 I conducted a usability analysis with other classmates.  
 What difficulties did I have?  
@@ -138,7 +138,7 @@ Coordinating the group and gathering useful feedback.
 What will I do?  
 Incorporate the suggestions from the usability review into the design.
 
-**Santiago Palacio  
+**Santiago Palacio**  
 What did I do?  
 I deployed the application to AWS.  
 What difficulties did I have?  
