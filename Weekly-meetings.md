@@ -93,16 +93,16 @@ Keep working on the development to meet the delivery requirements.
 # XV. Weekly 15: 2025-05-09
 
 **Santiago Vélez**  
-What did I do?**  
+What did I do?
 I corrected the data model diagram.  
-What difficulties did I have?**  
+What difficulties did I have? 
 Aligning the changes with the current implementation.  
-What will I do?**  
+What will I do? 
 Review the remaining diagrams to ensure consistency.
 
 **Santiago Palacio**  
 What did I do?  
-I translated the application into English and Portuguese.  
+I translated the application into Spanish and Portuguese.  
 What difficulties did I have?  
 Making sure the texts were properly translated using `.po` files.  
 What will I do?  
