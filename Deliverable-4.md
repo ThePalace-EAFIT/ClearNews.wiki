@@ -21,7 +21,6 @@
 | FR-17 | The system shall allow users to copy the results of an analysis with a single click | Yes | 4 |
 | FR-18 | If the user submits an article for verification, the system shall assess the credibility of the article using machine learning | Yes | 3 |
 | FR-19 | The user shall be able to access the history search | Yes | 3 |
-| FR-20 |  | Yes |  |
 
 # 2. System design
 
@@ -33,11 +32,15 @@ Diagram made with Draw.io
 
 ## _2.2. Implementation View_
 
+Diagram made with Draw.io
 
+![image](https://github.com/user-attachments/assets/05c5bcc9-b747-4cd6-a12f-34299927844c)
 
 ## _2.3. Data Model_
 
+Diagram made with Draw.io
 
+![image](https://github.com/user-attachments/assets/3e736ceb-427d-4a28-9b4a-fdfb975205f6)
 
 # 3. Usability analysis.
 
@@ -49,7 +52,7 @@ Diagram made with Draw.io
 
 # 4. Repository.
 
-
+https://github.com/ThePalace-EAFIT/ClearNews
 
 # 5. Video.
 
