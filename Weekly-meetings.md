@@ -63,7 +63,7 @@ We met to continue with the third delivery.
 
 **Santiago Palacio:** I improved the main page with the latest news.
 
-# XIII. Weekly 13: 2025-04-23
+# XIII. Weekly 13: 2025-04-21
 
 We met to analyze feedback and review the teacher's advice and corrections for the third sprint.
 
