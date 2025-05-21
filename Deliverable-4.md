@@ -66,7 +66,7 @@ https://github.com/users/ThePalace-EAFIT/projects/1/views/1
 
 ## _6.2. Weekly meetings._
 
-# XIV. Weekly 14: 2025-04-29
+### XIV. Weekly 14: 2025-04-29
 
 **Santiago Vélez**  
 What did I do?  
@@ -85,7 +85,7 @@ What will I do?
 Keep working on the development to meet the delivery requirements.
 
 
-# XV. Weekly 15: 2025-05-09
+### XV. Weekly 15: 2025-05-09
 
 **Santiago Vélez**  
 What did I do?
@@ -104,7 +104,7 @@ What will I do?
 Validate that internationalization works throughout the app.
 
 
-# XVI. Weekly 16: 2025-05-14
+### XVI. Weekly 16: 2025-05-14
 
 **Santiago Vélez**  
 What did I do?  
@@ -123,7 +123,7 @@ What will I do?
 Prepare the app for cloud deployment.
 
 
-# XVII. Weekly 17: 2025-05-20
+### XVII. Weekly 17: 2025-05-20
 
 **Santiago Vélez**  
 What did I do?  
