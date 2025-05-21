@@ -71,5 +71,3 @@ https://github.com/ThePalace-EAFIT/ClearNews/wiki/Weekly-meetings
 ## _6.3. Retrospective._
 
 https://github.com/ThePalace-EAFIT/ClearNews/wiki/Retrospective
-
-# 7. Sprint review.
