@@ -143,4 +143,6 @@ Monitor the application and ensure its stability.
 
 ## _6.3. Retrospective._
 
+In Sprint 4, we successfully completed development and deployed the application, meeting the stated requirements. The implemented functionality is robust and operational, which was a positive result for the team. 
 
+However, we identified that the interface could be improved, especially in terms of usability. We received a suggestion from the professor regarding the location of the search bar, indicating that it would be more appropriate to place it on the home page. As an action for the next sprint, we plan to redesign the home interface and include the search bar in a visible and accessible location. We will subsequently validate with the professor or users whether the improvement meets expectations.
