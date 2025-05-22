@@ -56,7 +56,7 @@ https://github.com/ThePalace-EAFIT/ClearNews
 
 # 5. Video.
 
-
+https://youtu.be/91dvOtP6a_0
 
 # 6. Project management.
 
